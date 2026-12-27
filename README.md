@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**snehasishkaity/snehasishkaity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Snehasish Kaity
 
-Here are some ideas to get you started:
+*Hobby developer from India building useful web apps.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+<a href="https://twitter.com/snehasishkaity" target="_blank">
+  <img src="https://img.shields.io/badge/Twitter-181717?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+</a>
+<a href="https://linkedin.com/in/snehasishkaity" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://instagram.com/snehasishkaity" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=snehasishkaity&label=PROFILE%20VIEWS&color=444444&style=flat-square" alt="Profile views" />
+
+</div>
+
+---
+
+### About
+
+- **Building** — [DeskSpace](https://github.com/snehasishkaity/DeskSpace) *(open to collaborators & feedback)*
+- **Learning** — Web app development
+- **Fun fact** — I'm 24 and didn'

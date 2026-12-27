@@ -28,4 +28,4 @@
 
 - **Building** — [DeskSpace](https://github.com/snehasishkaity/DeskSpace) *(open to collaborators & feedback)*
 - **Learning** — Web app development
-- **Fun fact** — I'm 24 and didn'
+- **Fun fact** — I'm 24 and didn't know how to code.
